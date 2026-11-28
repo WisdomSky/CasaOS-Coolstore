@@ -33,7 +33,7 @@ services:
     depends_on:
       - db
   db:
-    image: mariadb:11.8.9
+    image: mariadb:11.8.10
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: casaos
@@ -80,4 +80,4 @@ x-casaos:
   port_map: "8080"
   scheme: http
   version: 6.7.12
-  update_at: "2026-11-27"
+  update_at: "2026-11-28"

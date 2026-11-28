@@ -40,7 +40,7 @@ services:
     volumes:
       - /DATA/AppData/paperless/redis/data:/data
   db:
-    image: mariadb:10.6
+    image: mariadb:13.1.2
     restart: unless-stopped
     volumes:
       - /DATA/AppData/paperless/mysql:/var/lib/mysql
@@ -93,4 +93,4 @@ x-casaos:
   index: /
   scheme: http
   version: 3.5.1
-  update_at: "2026-11-27"
+  update_at: "2026-11-28"

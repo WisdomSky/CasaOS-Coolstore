@@ -28,7 +28,7 @@ services:
         source: /DATA/AppData/hestiacp/mariadb-logs
         target: /var/log/mysql
   mariadb:
-    image: mariadb:10.11.19
+    image: mariadb:10.11.20
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: root
@@ -78,4 +78,4 @@ x-casaos:
   port_map: "8083"
   scheme: http
   version: 1.10.5.2
-  update_at: "2026-11-27"
+  update_at: "2026-11-28"
