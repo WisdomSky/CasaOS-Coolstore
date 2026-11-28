@@ -29,7 +29,7 @@ services:
         source: /DATA/AppData/Wallabag/images
         target: /var/www/wallabag/web/assets/images
   db:
-    image: mariadb:10.11.19
+    image: mariadb:10.11.20
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: casaos

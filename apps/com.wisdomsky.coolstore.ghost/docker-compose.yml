@@ -20,7 +20,7 @@ services:
         source: /DATA/AppData/ghost/content
         target: /var/lib/ghost/content
   db:
-    image: mariadb:10.6.28
+    image: mariadb:13.1.2
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: casaos

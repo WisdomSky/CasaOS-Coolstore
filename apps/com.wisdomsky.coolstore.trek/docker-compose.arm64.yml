@@ -1,7 +1,7 @@
 name: trek
 services:
   app:
-    image: mauriceboe/trek:5.0.1@sha256:8ff3c7ec0110431353495fb9bbc6c0bd8edd91db25794024663362c7e1ef84f2
+    image: mauriceboe/trek:5.2.2@sha256:9ae862e870f0ebdbc724125a78b5a1cfd447c5e6965536acbc818bbdab083ede
     restart: unless-stopped
     ports:
       - target: 3000
@@ -39,4 +39,4 @@ x-casaos:
   index: /
   port_map: "3000"
   scheme: http
-  version: 5.0.1
+  version: 5.2.2

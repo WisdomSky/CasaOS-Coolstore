@@ -1,7 +1,7 @@
 name: freescout
 services:
   app:
-    image: nfrastack/freescout:2.2.26
+    image: nfrastack/freescout:2.2.27
     restart: unless-stopped
     ports:
       - target: 80
@@ -34,7 +34,7 @@ services:
     depends_on:
       - db
   db:
-    image: mariadb:11.8.9
+    image: mariadb:11.8.10
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: casaos
@@ -54,4 +54,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 2.2.26
+  version: 2.2.27

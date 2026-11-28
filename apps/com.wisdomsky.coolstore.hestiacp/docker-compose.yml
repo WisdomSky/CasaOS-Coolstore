@@ -28,7 +28,7 @@ services:
         source: /DATA/AppData/hestiacp/mariadb-logs
         target: /var/log/mysql
   mariadb:
-    image: mariadb:10.11.19
+    image: mariadb:10.11.20
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: root

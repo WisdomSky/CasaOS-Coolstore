@@ -33,7 +33,7 @@ services:
     depends_on:
       - db
   db:
-    image: mariadb:11.8.9@sha256:598b59cffbecf4562251d566c693319cd696a43ee53c7d443acf682d7232cdd8
+    image: mariadb:11.8.10@sha256:7a2da0d19d94146a762aa33af163ad0d2506db6a4eb188cac48cec7cf5674d06
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: casaos
