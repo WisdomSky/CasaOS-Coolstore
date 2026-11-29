@@ -1,7 +1,7 @@
 name: firefly-iii
 services:
   app:
-    image: fireflyiii/core:version-6.7.12@sha256:b2a7d56098a6630ef52dd530dc3762ac75cd594e85bbe30722206b6d5546c072
+    image: fireflyiii/core:version-6.7.14@sha256:ddf1ed74f6aaea78b2544e15fc1903af3f45af13eefb9bf2887ed0a5002bd513
     restart: unless-stopped
     ports:
       - target: 8080
@@ -65,4 +65,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 6.7.12
+  version: 6.7.14
