@@ -13,18 +13,18 @@
   "tips": {
     "before_install": "Change `SEARXNG_SECRET` and `SEARXNG_BASE_URL` in the app settings. SearXNG has no built-in login; put it behind a reverse proxy if exposed publicly."
   },
-  "update_at": "2026-11-29",
+  "update_at": "2026-11-30",
   "title": "SearXNG",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.searxng",
-  "version": "2026.11.29-254cb8159",
+  "version": "2026.11.30-ac80ddb03",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 102786163,
-    "arm": 96355336,
-    "arm64": 100159689
+    "amd64": 102786365,
+    "arm": 96354194,
+    "arm64": 100159895
   }
 }

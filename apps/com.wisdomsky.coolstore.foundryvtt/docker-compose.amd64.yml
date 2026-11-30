@@ -1,7 +1,7 @@
 name: foundryvtt
 services:
   app:
-    image: ghcr.io/felddy/foundryvtt:14.370@sha256:e52843659a55d30d7b6a4a1c3b6035422935d9889f2ce6ceaf4ad0bd15c0dd55
+    image: ghcr.io/felddy/foundryvtt:14.371@sha256:4197af70dff4823082d966653f30f454bae8d08a04d296b6436f15d8fa86b636
     hostname: foundryvtt
     restart: unless-stopped
     ports:
@@ -31,4 +31,4 @@ x-casaos:
   index: /
   port_map: "30000"
   scheme: http
-  version: "14.370"
+  version: "14.371"

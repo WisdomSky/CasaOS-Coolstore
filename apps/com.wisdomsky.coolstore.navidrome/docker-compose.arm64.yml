@@ -1,7 +1,7 @@
 name: coolstore-navidrome
 services:
   navidrome:
-    image: deluan/navidrome:0.64.2@sha256:bb5b2e422a8777e19daeb9995b7ca22f34097c8529f3192f37eefc80fe7653a5
+    image: deluan/navidrome:0.65.0@sha256:a04f8142fd13ad2acbecfd2245734622822a3195b41ed40248e254f17c39f3ac
     ports:
       - "4533:4533"
     restart: unless-stopped
@@ -27,4 +27,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.navidrome
   index: /
   scheme: http
-  version: 0.64.2
+  version: 0.65.0

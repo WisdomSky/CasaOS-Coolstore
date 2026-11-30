@@ -12,17 +12,17 @@
   "tips": {
     "before_install": "Requires a purchased FoundryVTT license. Set `FOUNDRY_USERNAME`, `FOUNDRY_PASSWORD`, `FOUNDRY_ADMIN_KEY`, and optionally `FOUNDRY_LICENSE_KEY` in the app settings. The stable hostname is required for license activation."
   },
-  "update_at": "2026-11-29",
+  "update_at": "2026-11-30",
   "title": "FoundryVTT",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.foundryvtt",
-  "version": "14.370",
+  "version": "14.371",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 120530955,
-    "arm64": 120783726
+    "amd64": 120845056,
+    "arm64": 121094081
   }
 }
