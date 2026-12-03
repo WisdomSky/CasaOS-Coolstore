@@ -1,7 +1,7 @@
 name: playit-docker-web
 services:
   playit:
-    image: wisdomsky/playit-docker-web:2.0.2@sha256:4674d51873195937bba52ffa410f23c6ce1f6144fda3907f7318e6ad17c0bee4
+    image: wisdomsky/playit-docker-web:2.1.0@sha256:d50015164661d9a84eec8cb5d6f773d542f82454985191fc64ca3ff80f0859b7
     restart: unless-stopped
     network_mode: host
     ports:
@@ -21,4 +21,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.playit-docker-web
   index: /
   scheme: http
-  version: 2.0.2
+  version: 2.1.0

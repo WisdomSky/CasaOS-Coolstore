@@ -1,7 +1,7 @@
 name: tandoor
 services:
   app:
-    image: vabene1111/recipes:2@sha256:d458efd01d03bb34860180224bda58b39298c4d80826b69c856b0a844f4be727
+    image: vabene1111/recipes:2@sha256:87052a39ef414d5be24109ca04f5dc22f8b84424a39ddda22e666408960d778c
     restart: unless-stopped
     environment:
       SECRET_KEY: ""

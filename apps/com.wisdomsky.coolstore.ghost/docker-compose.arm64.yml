@@ -1,7 +1,7 @@
 name: ghost
 services:
   app:
-    image: ghost:6.79.0@sha256:bcb6b26c9a333897d14a04d12014e4d42a5776891a66ed584b18e855251e7347
+    image: ghost:6.80.0@sha256:39cfacd8c72c8c30c0f6f8374606b5473239f960a1de0d4eec351e5320eb44bf
     environment:
       database__client: mysql
       database__connection__host: db
@@ -20,7 +20,7 @@ services:
         source: /DATA/AppData/ghost/content
         target: /var/lib/ghost/content
   db:
-    image: mariadb:13.1.2@sha256:80a11fd6ea1d40ea444e34179989f7a297be52e338c214341ae3a99537567cc2
+    image: mariadb:13.1.2@sha256:2a069eeb78c1d8520e60680ac13e6f05d85857c098b7f0721f28263a65ff70c3
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: casaos
@@ -49,4 +49,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.ghost
   index: /
   scheme: http
-  version: 6.79.0
+  version: 6.80.0

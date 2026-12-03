@@ -1,7 +1,7 @@
 name: suggestarr
 services:
   app:
-    image: ciuse99/suggestarr:v3.5.0@sha256:77850797184e7f4b43d9c4a8090bff0319668a9ed3a0d2bd6b7f2eeb4f3f472c
+    image: ciuse99/suggestarr:v3.6.0@sha256:5574337e95fe1f20425a5281f1b46c6538da9d8cb105ac47b300720c009bc1a6
     restart: unless-stopped
     ports:
       - target: 4455
@@ -34,4 +34,4 @@ x-casaos:
   index: /
   port_map: "4455"
   scheme: http
-  version: 3.5.0
+  version: 3.6.0

@@ -1,7 +1,7 @@
 name: esphome
 services:
   app:
-    image: esphome/esphome:2026.11@sha256:49592dfe11e883c1e2d5adb25129598e538fb365c2e7564407a6579ea7ae947b
+    image: esphome/esphome:2026.11@sha256:c8cbcac2b2c71e1289ef49de0c977e7e3e986670db11a3643bd847bf4e0eabe2
     restart: unless-stopped
     network_mode: host
     privileged: true

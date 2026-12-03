@@ -40,7 +40,7 @@ services:
     volumes:
       - /DATA/AppData/paperless/redis/data:/data
   db:
-    image: mariadb:13.1.2@sha256:80a11fd6ea1d40ea444e34179989f7a297be52e338c214341ae3a99537567cc2
+    image: mariadb:13.1.2@sha256:2a069eeb78c1d8520e60680ac13e6f05d85857c098b7f0721f28263a65ff70c3
     restart: unless-stopped
     volumes:
       - /DATA/AppData/paperless/mysql:/var/lib/mysql

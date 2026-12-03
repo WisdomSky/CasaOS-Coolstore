@@ -1,7 +1,7 @@
 name: draw-io
 services:
   app:
-    image: jgraph/drawio:32.7.7@sha256:c793c9eb9fba817467cd49315aa33e092a370d3c4fed99f820b4b764ebac19b7
+    image: jgraph/drawio:32.8.0@sha256:a6c51d5dd9a39e7f313d66aa35973790a7ae5923103937177a9ba789866c0235
     restart: unless-stopped
     environment:
       LETS_ENCRYPT_ENABLED: false
@@ -29,4 +29,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.draw-io
   index: /
   scheme: http
-  version: 32.7.7
+  version: 32.8.0

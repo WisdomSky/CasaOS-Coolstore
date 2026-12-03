@@ -14,7 +14,7 @@
   ],
   "thumbnail": "/apps/com.wisdomsky.coolstore.casaos-toolbox/assets/icon.webp",
   "category": "Others",
-  "update_at": "2026-11-30",
+  "update_at": "2026-12-03",
   "title": "CasaOS Toolbox",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.casaos-toolbox",
@@ -24,7 +24,7 @@
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 580187163,
-    "arm64": 567557608
+    "amd64": 578688692,
+    "arm64": 566083856
   }
 }

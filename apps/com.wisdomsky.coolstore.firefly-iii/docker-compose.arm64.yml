@@ -1,7 +1,7 @@
 name: firefly-iii
 services:
   app:
-    image: fireflyiii/core:version-6.7.14@sha256:ddf1ed74f6aaea78b2544e15fc1903af3f45af13eefb9bf2887ed0a5002bd513
+    image: fireflyiii/core:version-6.7.15@sha256:a412fff8758ab7a46c9bb4f12ded3d7c6bb6a00cfcde0dc73bf7033e6040383f
     restart: unless-stopped
     ports:
       - target: 8080
@@ -33,7 +33,7 @@ services:
     depends_on:
       - db
   db:
-    image: mariadb:11.8.10@sha256:7a2da0d19d94146a762aa33af163ad0d2506db6a4eb188cac48cec7cf5674d06
+    image: mariadb:11.8.10@sha256:84449b541683ad2a9a5c79000aa7b83cc72b075fd8216f6aef18b8622430ef3d
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: casaos
@@ -65,4 +65,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 6.7.14
+  version: 6.7.15

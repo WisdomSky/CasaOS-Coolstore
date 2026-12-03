@@ -13,7 +13,7 @@
   "tips": {
     "before_install": "MagicMirror has no authentication. Keep it on a trusted LAN. Edit `/DATA/AppData/magicmirror/config/config.js` to add modules, calendars, and news feeds."
   },
-  "update_at": "2026-11-30",
+  "update_at": "2026-12-03",
   "title": "MagicMirror²",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.magicmirror",
@@ -23,8 +23,8 @@
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 74884122,
-    "arm": 56237500,
-    "arm64": 74654670
+    "amd64": 74888794,
+    "arm": 56237482,
+    "arm64": 74655680
   }
 }

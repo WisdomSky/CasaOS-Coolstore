@@ -1,7 +1,7 @@
 name: joomla
 services:
   app:
-    image: joomla:5.4-apache@sha256:c41684880a11149e4ff40e215f7116d441e8461d4529fb6a0fe08a8447c22d37
+    image: joomla:6.2.2-apache@sha256:b739c35a774e63e02633e9b8f4e8da34bd89a4fee99b54dee70d0ab08eeaebee
     environment:
       JOOMLA_DB_HOST: joomladb
       JOOMLA_DB_USER: joomla
@@ -18,7 +18,7 @@ services:
         source: /DATA/AppData/$AppID/www
         target: /var/www/html
   joomladb:
-    image: mysql:8.4.13@sha256:f0c7a4430d773ef8433aae82e08cb02ade4a6ad806a18b1610a48a1728fbdfd5
+    image: mysql:8.4.13@sha256:8ab06871f85315a16804c7d32308089e969b40760267cac32ba7f7c5e62de090
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: casaos
@@ -38,4 +38,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.joomla
   index: /
   scheme: http
-  version: 5.4-apache
+  version: 6.2.2-apache
