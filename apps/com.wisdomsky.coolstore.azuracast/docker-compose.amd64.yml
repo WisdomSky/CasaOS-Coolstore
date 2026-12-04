@@ -1,7 +1,7 @@
 name: azuracast
 services:
   app:
-    image: ghcr.io/azuracast/azuracast:latest@sha256:a69d758c6c74b10b9eeadd94b86b48461cbc69b8fcedf70f9f80b89436333c1a
+    image: ghcr.io/azuracast/azuracast:latest@sha256:620d0055d25be4318873bc3f931936362724f0e9076ccaf48db200d36886c05a
     restart: unless-stopped
     ports:
       - target: 80

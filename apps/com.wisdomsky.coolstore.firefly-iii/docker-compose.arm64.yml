@@ -45,7 +45,7 @@ services:
         source: /DATA/AppData/firefly-iii/db
         target: /var/lib/mysql
   cron:
-    image: alpine:latest@sha256:1829893486be257df5049ab3b7fc95afbd0fc09d89803cbc580bda1ba5386b29
+    image: alpine:latest@sha256:ca854714302d4ae20c984954864dd1e314230ddbf2164d78300429d975f9c306
     restart: unless-stopped
     depends_on:
       - app

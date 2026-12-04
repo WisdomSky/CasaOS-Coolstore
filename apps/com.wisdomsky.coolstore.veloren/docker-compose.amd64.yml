@@ -1,7 +1,7 @@
 name: veloren
 services:
   app:
-    image: registry.gitlab.com/veloren/veloren/server-cli:weekly@sha256:b8060cbadc81a1eaf1ba4782c6d4f13f0e66612d25d619184e20ce15176a7111
+    image: registry.gitlab.com/veloren/veloren/server-cli:weekly@sha256:f1bdb3af0cb1fe1d7b5eea66201834b96632810d1d3593d3c8dcd4e5f1af6871
     restart: unless-stopped
     stdin_open: true
     tty: true

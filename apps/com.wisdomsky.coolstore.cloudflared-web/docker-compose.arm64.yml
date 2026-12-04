@@ -1,7 +1,7 @@
 name: cloudflared-web
 services:
   cloudflared:
-    image: wisdomsky/cloudflared-web:2026.11.2@sha256:6642cab0099e4395310d7a6aa95c2563eed1fa2ff75a4118b3e59bdd54c26071
+    image: wisdomsky/cloudflared-web:2026.12.0@sha256:070794d29016dc35fbb175f057600cc3fa3e250edfda4e53a4ec7a8d6db1ad7e
     restart: unless-stopped
     network_mode: host
     ports:
@@ -21,4 +21,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.cloudflared-web
   index: /
   scheme: http
-  version: 2026.11.2
+  version: 2026.12.0
