@@ -1,7 +1,7 @@
 name: copyparty
 services:
   app:
-    image: copyparty/ac:1.20.28@sha256:7f79e4e557176069d2b2ad25d2651b5700c630d1186846ab742846ce0004dab0
+    image: copyparty/ac:1.20.29@sha256:662c42f59efbdd4fdecf7757c6ecd0b69d96165f082a949baa16546be25bd3c1
     restart: unless-stopped
     user: "1000:1000"
     ports:
@@ -40,4 +40,4 @@ x-casaos:
   index: /
   port_map: "3923"
   scheme: http
-  version: 1.20.28
+  version: 1.20.29

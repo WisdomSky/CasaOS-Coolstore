@@ -12,17 +12,17 @@
   "tips": {
     "before_install": "The initial admin is `admin@example.com` with password `casaos`. Change it after first login. Set `APP_URL` to your CasaOS address and configure IMAP/SMTP in the app settings for real mail flow."
   },
-  "update_at": "2026-12-04",
+  "update_at": "2026-12-05",
   "title": "FreeScout",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.freescout",
-  "version": "2.2.27",
+  "version": "2.2.28",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 291751119,
-    "arm64": 287052223
+    "amd64": 289400616,
+    "arm64": 284828303
   }
 }

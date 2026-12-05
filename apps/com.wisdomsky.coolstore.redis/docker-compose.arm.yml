@@ -1,7 +1,7 @@
 name: redis
 services:
   app:
-    image: redis:8.8.4@sha256:ee53007ae1f5a49e16b32af057d7cf1a6d8829305b09cdce74c93b0bfcb9785e
+    image: redis:8.6.9@sha256:2e51c6eaa14bf3c25e1a086c038e24bdeddb75d6b1a2c11f20ae5f122a3a993f
     restart: unless-stopped
     ports:
       - target: 6379
@@ -22,4 +22,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.redis
   index: /
   port_map: "6379"
-  version: 8.8.4
+  version: 8.6.9
