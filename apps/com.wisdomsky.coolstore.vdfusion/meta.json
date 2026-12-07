@@ -15,16 +15,16 @@
   "tips": {
     "before_install": "VDFusion has no authentication. Keep it on a trusted LAN or behind a reverse proxy. The app is amd64-only."
   },
-  "update_at": "2026-12-06",
+  "update_at": "2026-12-07",
   "title": "VDFusion",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.vdfusion",
-  "version": "1.3.299",
+  "version": "1.4.1",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 68430965
+    "amd64": 68435915
   }
 }
