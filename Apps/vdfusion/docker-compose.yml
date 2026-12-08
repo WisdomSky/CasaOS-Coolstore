@@ -44,4 +44,4 @@ x-casaos:
   port_map: "8080"
   scheme: http
   version: 1.4.1
-  update_at: "2026-12-07"
+  update_at: "2026-12-08"

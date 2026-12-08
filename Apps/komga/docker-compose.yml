@@ -1,7 +1,7 @@
 name: komga
 services:
   app:
-    image: gotson/komga:1.30.2
+    image: gotson/komga:1.30.3
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -47,5 +47,5 @@ x-casaos:
   id: com.wisdomsky.coolstore.komga
   index: /
   scheme: http
-  version: 1.30.2
-  update_at: "2026-12-07"
+  version: 1.30.3
+  update_at: "2026-12-08"
