@@ -18,7 +18,7 @@ services:
         source: /DATA/AppData/$AppID/www
         target: /var/www/html
   joomladb:
-    image: mysql:8.4.13@sha256:cba6b7d9c5435f4239230d8ae216ccffd03a2ed79b5f6e5057af47be863fd4dc
+    image: mysql:8.4.13@sha256:2873e8d2292fdea6a376f8abb7b09ec40f9b9a89ceb670c5a876402f74b0e61a
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: casaos

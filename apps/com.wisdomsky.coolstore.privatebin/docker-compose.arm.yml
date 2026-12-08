@@ -1,7 +1,7 @@
 name: privatebin
 services:
   app:
-    image: privatebin/nginx-fpm-alpine:2.1.1@sha256:674ca61cfacb013efaeaa637a5131e5a3a19303899161867aabf228b3b0f754c
+    image: privatebin/nginx-fpm-alpine:2.1.1@sha256:5e48f2cd18030bb0eef96f13c00df7b5ce78b6e21083bceefbf0c1b242c738de
     restart: unless-stopped
     environment:
       PUID: $PUID

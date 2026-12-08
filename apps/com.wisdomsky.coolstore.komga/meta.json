@@ -10,18 +10,18 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.komga/assets/app-icon.webp",
   "category": "Media",
-  "update_at": "2026-12-07",
+  "update_at": "2026-12-08",
   "title": "Komga",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.komga",
-  "version": "1.30.2",
+  "version": "1.30.3",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 259623358,
-    "arm": 228491104,
-    "arm64": 254845393
+    "amd64": 256307290,
+    "arm": 222624849,
+    "arm64": 252052640
   }
 }

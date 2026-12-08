@@ -1,7 +1,7 @@
 name: hestiacp
 services:
   app:
-    image: dddmmm/hestiacp:1.10.5.2@sha256:c0f9c1d2f7d622275909789d3e3664b0be9a19ef0e83bbfa2eb642ce25f33f8f
+    image: dddmmm/hestiacp:1.10.10.1@sha256:c6522995ac65964cc8e6b6a2cde39f02ac24cd40ecf4dad67d25d49f40a6a6ee
     hostname: hestia.localhost
     restart: unless-stopped
     privileged: true
@@ -55,4 +55,4 @@ x-casaos:
   index: /
   port_map: "8083"
   scheme: http
-  version: 1.10.5.2
+  version: 1.10.10.1
