@@ -35,7 +35,7 @@ services:
       PAPERLESS_TIKA_GOTENBERG_ENDPOINT: http://gotenberg:3000
       PAPERLESS_TIKA_ENDPOINT: http://tika:9998
   broker:
-    image: redis:8.6.9
+    image: redis:8.8.6
     restart: unless-stopped
     volumes:
       - /DATA/AppData/paperless/redis/data:/data
@@ -93,4 +93,4 @@ x-casaos:
   index: /
   scheme: http
   version: 3.5.1
-  update_at: "2026-12-08"
+  update_at: "2026-12-09"
