@@ -1,7 +1,7 @@
 name: vdfusion
 services:
   app:
-    image: ghcr.io/vsl86/vdfusion:v1.4.1@sha256:000581c2aa093fafc6d136ecf5f23486a1c1edf04466e5ec13242b98f76d99b2
+    image: ghcr.io/vsl86/vdfusion:v1.4.199@sha256:2682ef37d78a8f31ab34a286d28da6a6332d1900718fe5e38df4f59958efda22
     restart: unless-stopped
     ports:
       - target: 8080
@@ -27,4 +27,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 1.4.1
+  version: 1.4.199

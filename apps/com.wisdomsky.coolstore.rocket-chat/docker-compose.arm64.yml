@@ -10,7 +10,7 @@ services:
     depends_on:
       - db
   db:
-    image: mongo:8.0.38@sha256:a3ac8f9baa34aac4961d63eb0577172c19ee285569f41988a0e72f541763ba92
+    image: mongo:8.0.40@sha256:5a393d19c65e393048f1f2c7721f0f035322723980e88a9651bb5bc6d101e592
     restart: unless-stopped
     network_mode: host
     command:

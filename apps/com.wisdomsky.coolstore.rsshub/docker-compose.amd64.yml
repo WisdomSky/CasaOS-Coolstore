@@ -1,7 +1,7 @@
 name: rsshub
 services:
   app:
-    image: diygod/rsshub:2026-12-08@sha256:698f25bc4a65eb2d4831b680724d1e32c3fff79c6c3c29d846652b32c09a4722
+    image: diygod/rsshub:2026-12-09@sha256:10204cb6a59935a7b90c1078a5e4d2aca70d46a3b1e45d429dff621df2e6fce6
     restart: unless-stopped
     environment:
       NODE_ENV: production
@@ -23,7 +23,7 @@ services:
         hard: 0
         soft: 0
   redis:
-    image: redis:8.8.5-alpine@sha256:95aaa2d67ec82e0e793aae649f87adb0073f7aa6ddc7c8943aae79e68474d8e8
+    image: redis:8.8.6-alpine@sha256:87f79724647cd38fd69a2d9fd3ddc0b5f4e0957e2357fa2e1484b1b1ae9ea8ce
     restart: always
     volumes:
       - type: bind
@@ -38,4 +38,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.rsshub
   index: /
   scheme: http
-  version: "2026-12-08"
+  version: "2026-12-09"
