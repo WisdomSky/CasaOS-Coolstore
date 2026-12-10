@@ -1,7 +1,7 @@
 name: ghost
 services:
   app:
-    image: ghost:6.82.0@sha256:b7bb2e3240aaf417dac18b7e58d2c20abdfe96b0a69fc1b8ea6159ed2d696d23
+    image: ghost:6.82.0@sha256:fd2239324aa0825d013effb08b17d5ea3cb51b4fc705cb4ed88353e4002e7ef6
     environment:
       database__client: mysql
       database__connection__host: db

@@ -1,7 +1,7 @@
 name: wallabag
 services:
   app:
-    image: wallabag/wallabag
+    image: wallabag/wallabag:2
     restart: unless-stopped
     environment:
       SYMFONY__ENV__DATABASE_DRIVER: pdo_mysql
@@ -41,7 +41,7 @@ services:
         source: /DATA/AppData/Wallabag/mysql
         target: /var/lib/mysql
   redis:
-    image: redis:7.4-alpine
+    image: redis:7.4.12-alpine
     restart: unless-stopped
     volumes:
       - type: bind
@@ -56,4 +56,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 2.6.15
+  version: "2"

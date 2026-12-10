@@ -1,7 +1,7 @@
 name: vdfusion
 services:
   app:
-    image: ghcr.io/vsl86/vdfusion:v1.4.199@sha256:2682ef37d78a8f31ab34a286d28da6a6332d1900718fe5e38df4f59958efda22
+    image: ghcr.io/vsl86/vdfusion:v1.4.199@sha256:019a3063f5cfb7b1e49cdd456cef82a8f4f07c63e91a58ed8383379f5499510a
     restart: unless-stopped
     ports:
       - target: 8080
