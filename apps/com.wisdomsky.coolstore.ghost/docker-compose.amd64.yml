@@ -1,7 +1,7 @@
 name: ghost
 services:
   app:
-    image: ghost:6.82.0@sha256:fd2239324aa0825d013effb08b17d5ea3cb51b4fc705cb4ed88353e4002e7ef6
+    image: ghost:6.83.0@sha256:504880b038fd6b89e50e6556449590bc3612a6c7aa5555fa81f35135610b1d01
     environment:
       database__client: mysql
       database__connection__host: db
@@ -49,4 +49,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.ghost
   index: /
   scheme: http
-  version: 6.82.0
+  version: 6.83.0

@@ -1,7 +1,7 @@
 name: paperless
 services:
   paperless:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.5.1@sha256:f477d12a1ff8740d9a32bccc50814cd7740bf00d5e2694c294ae0334bb956539
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.0@sha256:a83fac5ba504bcb8500279acc8de635fbc18cdbad9b8401084abb7cfe55bfacf
     restart: unless-stopped
     depends_on:
       - db
@@ -35,7 +35,7 @@ services:
       PAPERLESS_TIKA_GOTENBERG_ENDPOINT: http://gotenberg:3000
       PAPERLESS_TIKA_ENDPOINT: http://tika:9998
   broker:
-    image: redis:8.8.6@sha256:5f036ea2a84a3849da8f5b04cebc39d5ce0c727fa8eddc8d61ff51047ff6a0c1
+    image: redis:8.6@sha256:83ebafe7415c95f3e323a19afec5579d2f10f919dae9c6a60db024152ba0fb21
     restart: unless-stopped
     volumes:
       - /DATA/AppData/paperless/redis/data:/data
@@ -73,4 +73,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.paperless-ngx
   index: /
   scheme: http
-  version: 3.5.1
+  version: 3.6.0

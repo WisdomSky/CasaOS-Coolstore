@@ -1,7 +1,7 @@
 name: traefik
 services:
   app:
-    image: traefik:v3.8.1@sha256:fa2ec494851c89032a4dcd60b4e7344202b2c149cb66da59a8ba5bfb0667019f
+    image: traefik:v3.8.2@sha256:d7cc61a685c485ff47423c43c4408e9f21ff50225ab86e42e96190074d80541b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -45,4 +45,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.traefik
   index: /
   scheme: http
-  version: 3.8.1
+  version: 3.8.2

@@ -1,7 +1,7 @@
 name: searxng
 services:
   app:
-    image: searxng/searxng:2026.12.6-410179429@sha256:a7060bfb0846b7105a21b1fb4ad0bf33751a3c11ede88a3764e207adebe1c079
+    image: searxng/searxng:2026.12.11-810901eb5@sha256:eb77135f06a2af8b586fd3eecc476bf24e91b337b39624bff4dc4b93bd95c09f
     restart: unless-stopped
     ports:
       - target: 8080
@@ -37,4 +37,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 2026.12.6-410179429
+  version: 2026.12.11-810901eb5
