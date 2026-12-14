@@ -1,7 +1,7 @@
 name: tandoor
 services:
   app:
-    image: vabene1111/recipes:2@sha256:d1b4227f5810cd1486d65cf529f759af0e1126fcf7d96418d1fd156a82710e37
+    image: vabene1111/recipes:1@sha256:6e77bd6582ef2c9c05ef018e679fa60509a33b9c63f5dba7e2dcbb77cbc78a3f
     restart: unless-stopped
     environment:
       SECRET_KEY: ""
@@ -50,4 +50,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.tandoor
   index: /
   scheme: http
-  version: "2"
+  version: "1"

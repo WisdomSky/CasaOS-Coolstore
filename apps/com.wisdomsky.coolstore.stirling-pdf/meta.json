@@ -12,17 +12,17 @@
   ],
   "thumbnail": "/apps/com.wisdomsky.coolstore.stirling-pdf/assets/stirling.webp",
   "category": "Productivity",
-  "update_at": "2026-12-13",
+  "update_at": "2026-12-14",
   "title": "Stirling PDF",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.stirling-pdf",
-  "version": "3.6.0",
+  "version": "3.2.2",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 691523772,
-    "arm64": 679842584
+    "amd64": 691533895,
+    "arm64": 679852727
   }
 }
