@@ -1,7 +1,7 @@
 name: stirling-pdf
 services:
   app:
-    image: frooodle/s-pdf
+    image: frooodle/s-pdf:3.6.1@sha256:7548b651caf3cffb3b4f93dbafb958fafea1f9e525383646d0bb627b9790f02f
     restart: unless-stopped
     environment:
       APP_HOME_NAME: Stirling PDF
@@ -20,4 +20,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.stirling-pdf
   index: /
   scheme: http
-  version: 3.2.2
+  version: 3.6.1

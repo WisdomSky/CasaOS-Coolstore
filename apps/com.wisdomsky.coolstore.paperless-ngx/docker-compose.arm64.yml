@@ -1,7 +1,7 @@
 name: paperless
 services:
   paperless:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.0@sha256:7bf1b961df384db7cf74383332c658cfc48d95470afd9726a51f44dfd95a9478
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.1@sha256:9dfcb3a3d8d2b860f3f9515f5629dd6cd0f4c769927e8b368a55f05245c36bb4
     restart: unless-stopped
     depends_on:
       - db
@@ -73,4 +73,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.paperless-ngx
   index: /
   scheme: http
-  version: 3.6.0
+  version: 3.6.1
