@@ -22,7 +22,7 @@ services:
         source: /DATA/AppData/ghost/content
         target: /var/lib/ghost/content
   db:
-    image: mariadb:13.1.2
+    image: mariadb:12.3.4
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: casaos
@@ -63,4 +63,4 @@ x-casaos:
   index: /
   scheme: http
   version: 6.84.0
-  update_at: "2026-12-15"
+  update_at: "2026-12-16"
