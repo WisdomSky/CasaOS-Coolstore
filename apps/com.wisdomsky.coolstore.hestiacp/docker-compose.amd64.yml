@@ -28,7 +28,7 @@ services:
         source: /DATA/AppData/hestiacp/mariadb-logs
         target: /var/log/mysql
   mariadb:
-    image: mariadb:10.11.20@sha256:725f7c42fe4297b8000f64d24234a0cab701e65865eee61e46ed7a503b726811
+    image: mariadb:10.11.20@sha256:db58a052f4740723862050c7593098a2948c798e65d61d7be224211659f05779
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: root

@@ -1,7 +1,7 @@
 name: cloudflared-web
 services:
   cloudflared:
-    image: wisdomsky/cloudflared-web:2026.12.0@sha256:93e50e04c89498752f27bfdc68fff2877eeb2b075b71c33c2c3a8bc1b866cd21
+    image: wisdomsky/cloudflared-web:2026.12.0@sha256:d4422fbe18e0f315e66dfcb2721eefed419f462ebc8f063df67e9541da43765a
     restart: unless-stopped
     network_mode: host
     ports:

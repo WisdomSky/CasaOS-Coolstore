@@ -1,7 +1,7 @@
 name: traefik
 services:
   app:
-    image: traefik:v3.8.2@sha256:d7cc61a685c485ff47423c43c4408e9f21ff50225ab86e42e96190074d80541b
+    image: traefik:v3.8.2@sha256:8d8a2877818d02eeb15028333d95c365ee7093d01c11838b54a3b42471d4afbb
     restart: unless-stopped
     environment:
       PUID: $PUID

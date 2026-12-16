@@ -1,7 +1,7 @@
 name: firefly-iii
 services:
   app:
-    image: fireflyiii/core:version-6.7.19@sha256:d597e15237cbe836b22d64aeb5eb33260e5f0f0a0c8530c8ea396d6a5d5ed68b
+    image: fireflyiii/core:version-6.7.20@sha256:9014b7b4a03bad85c39d98ac85d48e9f984a75e8a2a740111243399e79058efb
     restart: unless-stopped
     ports:
       - target: 8080
@@ -33,7 +33,7 @@ services:
     depends_on:
       - db
   db:
-    image: mariadb:11.8.10@sha256:18a884978dccdcf201eafc7a38d0ca86fec6d37000abf68da951337e1abb4529
+    image: mariadb:11.8.10@sha256:8ae188b3e7aef0a748fdaa35dbb6274e3c5ebbc0b21a33aca97077f8d52143a5
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: casaos
@@ -45,7 +45,7 @@ services:
         source: /DATA/AppData/firefly-iii/db
         target: /var/lib/mysql
   cron:
-    image: alpine:latest@sha256:9a02d613f3a6d99870f9a9dd74a8cd2fe7cd1e61ff8d0b44381464e26b8b8d0d
+    image: alpine:latest@sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1
     restart: unless-stopped
     depends_on:
       - app
@@ -65,4 +65,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 6.7.19
+  version: 6.7.20

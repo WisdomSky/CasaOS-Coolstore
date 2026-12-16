@@ -10,7 +10,7 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.traefik/assets/traefik.webp",
   "category": "Networking",
-  "update_at": "2026-12-15",
+  "update_at": "2026-12-16",
   "title": "Traefik",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.traefik",
@@ -20,8 +20,8 @@
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 64621316,
-    "arm": 59566304,
-    "arm64": 58600113
+    "amd64": 64625051,
+    "arm": 59567526,
+    "arm64": 58604018
   }
 }

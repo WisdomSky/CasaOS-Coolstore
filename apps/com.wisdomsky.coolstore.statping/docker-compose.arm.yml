@@ -23,7 +23,7 @@ services:
         source: /DATA/AppData/$AppID/app
         target: /app
   db:
-    image: postgres:15@sha256:e97186a1b38aa533e31e9227995678138e1272c22e09e2d65310d995db28106e
+    image: postgres:16.16@sha256:301798d668cd68f43d7bc46d809e81a4d846969ac505e9e6d20752fa5fc92760
     restart: unless-stopped
     environment:
       PUID: $PUID

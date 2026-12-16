@@ -13,18 +13,18 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.playit-docker-web/assets/icon.webp",
   "category": "Networking",
-  "update_at": "2026-12-15",
+  "update_at": "2026-12-16",
   "title": "Playit.gg",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.playit-docker-web",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 147423375,
-    "arm": 137275750,
-    "arm64": 146437799
+    "amd64": 147602403,
+    "arm": 137455387,
+    "arm64": 146619526
   }
 }
