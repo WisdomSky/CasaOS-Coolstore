@@ -14,7 +14,7 @@
   "tips": {
     "before_install": "The default account is `admin` with password `casaos`. Change the password in the compose file or app settings. Files are served from `/DATA/AppData/copyparty/files`."
   },
-  "update_at": "2026-12-16",
+  "update_at": "2026-12-17",
   "title": "copyparty",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.copyparty",
@@ -24,9 +24,9 @@
   ],
   "min_memory": 0,
   "min_image_size": {
-    "386": 39627000,
-    "amd64": 40378690,
-    "arm": 34488910,
-    "arm64": 39912985
+    "386": 40158796,
+    "amd64": 40956532,
+    "arm": 34548868,
+    "arm64": 39940259
   }
 }

@@ -1,7 +1,7 @@
 name: copyparty
 services:
   app:
-    image: copyparty/ac:1.20.29@sha256:61e69157c413992f579652c2d232da716349b5c5550cb21c12118fc032dd4ec9
+    image: copyparty/ac:1.20.29@sha256:e0997beeb1a004b8a86fff8cce55a7eaf43391d608b787695e45a2666670ca04
     restart: unless-stopped
     user: "1000:1000"
     ports:

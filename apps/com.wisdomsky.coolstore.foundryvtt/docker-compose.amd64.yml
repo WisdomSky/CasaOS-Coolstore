@@ -1,7 +1,7 @@
 name: foundryvtt
 services:
   app:
-    image: ghcr.io/felddy/foundryvtt:14.371@sha256:4197af70dff4823082d966653f30f454bae8d08a04d296b6436f15d8fa86b636
+    image: ghcr.io/felddy/foundryvtt:14.371@sha256:99d873201cefea8c92c1d6dc76f0211fc90a80cf0503221ec3c11361af28f8b1
     hostname: foundryvtt
     restart: unless-stopped
     ports:

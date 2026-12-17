@@ -1,7 +1,7 @@
 name: joomla
 services:
   app:
-    image: joomla:5.4-apache@sha256:89e692dd0b64c8c7898c849fa2b90a0222727457267cdd4cd57e5a7c216b0e5c
+    image: joomla:6.2.2-apache@sha256:ab6a0da842b26cf279813903864abcbbc82e86489848e4349d5e41ff6ceca111
     environment:
       JOOMLA_DB_HOST: joomladb
       JOOMLA_DB_USER: joomla
@@ -38,4 +38,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.joomla
   index: /
   scheme: http
-  version: 5.4-apache
+  version: 6.2.2-apache
