@@ -1,7 +1,7 @@
 name: rsshub
 services:
   app:
-    image: diygod/rsshub:2026-12-17@sha256:5c4c870b40631ad721518a017d4d72c5bd1826646b6baec318f7691b36f98bcf
+    image: diygod/rsshub:2026-12-18@sha256:1652bff8912d42cab559223f68a9a82ba0e3c9e1a228b2be69822d139f611daf
     restart: unless-stopped
     environment:
       NODE_ENV: production
@@ -38,4 +38,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.rsshub
   index: /
   scheme: http
-  version: "2026-12-17"
+  version: "2026-12-18"

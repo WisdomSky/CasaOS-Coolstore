@@ -10,18 +10,18 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.kavita/assets/logo.webp",
   "category": "Media",
-  "update_at": "2026-12-17",
+  "update_at": "2026-12-18",
   "title": "Kavita",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.kavita",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 253458279,
-    "arm": 241745131,
-    "arm64": 248657044
+    "amd64": 214266378,
+    "arm": 203116163,
+    "arm64": 209532622
   }
 }

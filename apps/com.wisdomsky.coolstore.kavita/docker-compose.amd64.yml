@@ -1,7 +1,7 @@
 name: kavita
 services:
   app:
-    image: jvmilazz0/kavita:0.9.1@sha256:c3ccdc5b4d935cd3a50cfc3776a0cfa3d55e04abbf77015e0c31156f72347123
+    image: jvmilazz0/kavita:0.9.2@sha256:ad47966ea8e07c8df295d3541f19531753531bc5ee647318b0561f6c0472d787
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -26,4 +26,4 @@ x-casaos:
   index: /
   port_map: "5000"
   scheme: http
-  version: 0.9.1
+  version: 0.9.2

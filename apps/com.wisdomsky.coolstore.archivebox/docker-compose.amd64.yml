@@ -1,7 +1,7 @@
 name: archivebox
 services:
   app:
-    image: archivebox/archivebox:0.9.77@sha256:5e6cf4b10b8bf8ef5ee1a99cb10be2ca1849174cdad5dfd7c3c5101b347dc667
+    image: archivebox/archivebox
     restart: unless-stopped
     environment:
       ALLOWED_HOSTS: "*"
