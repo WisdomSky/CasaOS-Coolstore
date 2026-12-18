@@ -1,7 +1,7 @@
 name: archivebox
 services:
   app:
-    image: archivebox/archivebox:0.9.77
+    image: archivebox/archivebox
     restart: unless-stopped
     environment:
       ALLOWED_HOSTS: "*"
@@ -55,4 +55,4 @@ x-casaos:
   index: /
   scheme: http
   version: 0.9.77
-  update_at: "2026-12-17"
+  update_at: "2026-12-18"
