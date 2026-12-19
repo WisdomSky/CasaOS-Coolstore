@@ -1,7 +1,7 @@
 name: tandoor
 services:
   app:
-    image: vabene1111/recipes:2@sha256:87052a39ef414d5be24109ca04f5dc22f8b84424a39ddda22e666408960d778c
+    image: vabene1111/recipes:2@sha256:3ca3b59644f7b090eb513fab53ac942656e7cff7516f264b98432513dd74aa3c
     restart: unless-stopped
     environment:
       SECRET_KEY: ""
@@ -28,7 +28,7 @@ services:
         source: /DATA/AppData/$AppID/mediafiles
         target: /opt/recipes/mediafiles
   db:
-    image: postgres:16.16@sha256:7229cf5d4a92515ec73652a78deff3f5de4ee54d2b7f304c38a8805fb9b7f579
+    image: postgres:19.0@sha256:d6722b8662a98955c4eb365a393854d23568af3b2fc2d7ebfbbaaceddb013f12
     restart: unless-stopped
     environment:
       PUID: $PUID

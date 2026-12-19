@@ -35,7 +35,7 @@ services:
       PAPERLESS_TIKA_GOTENBERG_ENDPOINT: http://gotenberg:3000
       PAPERLESS_TIKA_ENDPOINT: http://tika:9998
   broker:
-    image: redis:8.6@sha256:83ebafe7415c95f3e323a19afec5579d2f10f919dae9c6a60db024152ba0fb21
+    image: redis:8.8.6@sha256:7dccca8257ba8ebc8660a7abdcad308abfa0526b8a40e25c647fd41bff6812c9
     restart: unless-stopped
     volumes:
       - /DATA/AppData/paperless/redis/data:/data

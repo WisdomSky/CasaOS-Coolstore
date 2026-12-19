@@ -1,7 +1,7 @@
 name: joomla
 services:
   app:
-    image: joomla:6.2.2-apache@sha256:ad51e79fe9aaf3e7ae9daa4912ba229536cc7049ff505824774bb541341f927b
+    image: joomla:6.2.2-apache@sha256:b1d7812a8b573a094ab21668c9dd135dbadee2b465ebf509b10bb3d03396dde7
     environment:
       JOOMLA_DB_HOST: joomladb
       JOOMLA_DB_USER: joomla
