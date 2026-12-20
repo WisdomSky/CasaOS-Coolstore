@@ -9,17 +9,17 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.tandoor/assets/logo_color.svg",
   "category": "Home",
-  "update_at": "2026-12-19",
+  "update_at": "2026-12-20",
   "title": "Tandoor",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.tandoor",
-  "version": "2",
+  "version": "1",
   "categories": [
     "home"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 519495312,
-    "arm64": 514006000
+    "amd64": 301000566,
+    "arm64": 298758380
   }
 }

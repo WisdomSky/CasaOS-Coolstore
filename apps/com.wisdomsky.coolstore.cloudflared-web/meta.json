@@ -15,11 +15,11 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.cloudflared-web/assets/icon.webp",
   "category": "Networking",
-  "update_at": "2026-12-19",
+  "update_at": "2026-12-20",
   "title": "Cloudflared-web",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.cloudflared-web",
-  "version": "2026.12.1",
+  "version": "2026.10.5",
   "categories": [
     "networking"
   ],
