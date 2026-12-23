@@ -12,17 +12,17 @@
     "before_install": "## Credentials:\n\nusername: `admin`\n\npassword: `admin`\n"
   },
   "category": "Productivity",
-  "update_at": "2026-12-21",
+  "update_at": "2026-12-23",
   "title": "Paperless-ngx",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.paperless-ngx",
-  "version": "3.6.2",
+  "version": "3.6.3",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1903990759,
-    "arm64": 1848666350
+    "amd64": 2020207519,
+    "arm64": 1964609971
   }
 }

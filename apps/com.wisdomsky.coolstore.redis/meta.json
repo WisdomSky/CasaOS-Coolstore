@@ -11,19 +11,19 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.redis/assets/Untitled-2-512.webp",
   "category": "Developer",
-  "update_at": "2026-12-21",
+  "update_at": "2026-12-23",
   "title": "Redis",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.redis",
-  "version": "8.8.6",
+  "version": "8.12.2",
   "categories": [
     "developer"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "386": 45297270,
-    "amd64": 54668591,
-    "arm": 42231121,
-    "arm64": 54515394
+    "386": 47418585,
+    "amd64": 58972204,
+    "arm": 44330188,
+    "arm64": 58529078
   }
 }

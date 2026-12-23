@@ -1,7 +1,7 @@
 name: tandoor
 services:
   app:
-    image: vabene1111/recipes:1@sha256:f3fc539855c333256fa2dbaf4c2db806256bafb966fa8409a589a298d0cc0631
+    image: vabene1111/recipes:2@sha256:0331fff73187927f3196dc9e91c47e267820b22173be9f4ab9b747f6163dc6da
     restart: unless-stopped
     environment:
       SECRET_KEY: ""
@@ -28,7 +28,7 @@ services:
         source: /DATA/AppData/$AppID/mediafiles
         target: /opt/recipes/mediafiles
   db:
-    image: postgres:19.0@sha256:d6722b8662a98955c4eb365a393854d23568af3b2fc2d7ebfbbaaceddb013f12
+    image: postgres:16.16@sha256:3adddbb168971a92f5e43d7ad6e2f9e3d0e3586788993eae967c653844628537
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -50,4 +50,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.tandoor
   index: /
   scheme: http
-  version: "1"
+  version: "2"

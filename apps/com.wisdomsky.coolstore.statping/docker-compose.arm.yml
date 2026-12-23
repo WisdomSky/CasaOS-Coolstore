@@ -1,7 +1,7 @@
 name: statping
 services:
   app:
-    image: statping/statping
+    image: statping/statping:v0.90.74@sha256:47d70712f3781010d1fcd2030bee41d2bf168d4b4049c60bcab78ec78d9f05ff
     restart: always
     depends_on:
       - db
@@ -23,7 +23,7 @@ services:
         source: /DATA/AppData/$AppID/app
         target: /app
   db:
-    image: postgres:19.0@sha256:7b8267d95739c485cfe63430edda128f3c59ebac8c23b2f91b4e8370ad5d7276
+    image: postgres:16.16@sha256:c3c06b2a135ad1a8884e856f952cc68b3bf4338ed41d44f1e5c88d4da3e420ec
     restart: unless-stopped
     environment:
       PUID: $PUID

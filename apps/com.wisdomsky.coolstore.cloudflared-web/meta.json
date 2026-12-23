@@ -15,18 +15,18 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.cloudflared-web/assets/icon.webp",
   "category": "Networking",
-  "update_at": "2026-12-21",
+  "update_at": "2026-12-23",
   "title": "Cloudflared-web",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.cloudflared-web",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 251680946,
-    "arm": 226972792,
-    "arm64": 248745175
+    "amd64": 251777957,
+    "arm": 227075158,
+    "arm64": 248850262
   }
 }
