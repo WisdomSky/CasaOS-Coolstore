@@ -36,4 +36,4 @@ x-casaos:
   index: /
   port_map: "6379"
   version: 8.12.2
-  update_at: "2026-12-23"
+  update_at: "2026-12-24"
