@@ -9,17 +9,17 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.ghost/assets/ghost.webp",
   "category": "Social",
-  "update_at": "2026-12-24",
+  "update_at": "2026-12-25",
   "title": "Ghost",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.ghost",
-  "version": "6.85.0",
+  "version": "6.85.1",
   "categories": [
     "social"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 325184249,
-    "arm64": 323156707
+    "amd64": 324834290,
+    "arm64": 322793097
   }
 }
