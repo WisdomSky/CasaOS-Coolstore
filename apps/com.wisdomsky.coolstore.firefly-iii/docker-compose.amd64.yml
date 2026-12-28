@@ -1,7 +1,7 @@
 name: firefly-iii
 services:
   app:
-    image: fireflyiii/core:version-6.7.24@sha256:84711d0ba270973615c2aa541f085bcdb40f1169e1effb7133b4a8395de40e57
+    image: fireflyiii/core:version-6.7.24@sha256:589f9ed240c547575da078bfaac9fd897c821f70f51eb019b5a97585483553ff
     restart: unless-stopped
     ports:
       - target: 8080

@@ -1,7 +1,7 @@
 name: draw-io
 services:
   app:
-    image: jgraph/drawio:33.0.9@sha256:2c23280c417c52f324a833da0b3eeb9ea9d22e3538a4017fe0c2cc20fce78b3a
+    image: jgraph/drawio:33.0.9@sha256:d9fa7f7f02a9d1cb27924e38c03e00bbee1732c3f4db594e6fd3799a538ba938
     restart: unless-stopped
     environment:
       LETS_ENCRYPT_ENABLED: false
