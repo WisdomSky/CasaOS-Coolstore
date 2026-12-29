@@ -10,18 +10,18 @@
   "author": "WisdomSky",
   "thumbnail": "/apps/com.wisdomsky.coolstore.privatebin/assets/privatebin.webp",
   "category": "Productivity",
-  "update_at": "2026-12-28",
+  "update_at": "2026-12-29",
   "title": "Privatebin",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.privatebin",
-  "version": "2.1.1",
+  "version": "2.1.0",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 43139237,
-    "arm": 38391570,
-    "arm64": 42982505
+    "amd64": 43877543,
+    "arm": 39212973,
+    "arm64": 43760204
   }
 }

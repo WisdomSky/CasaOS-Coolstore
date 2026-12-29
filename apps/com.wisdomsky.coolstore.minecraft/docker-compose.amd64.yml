@@ -1,7 +1,7 @@
 name: minecraft
 services:
   app:
-    image: itzg/minecraft-server:2026.12.1@sha256:437ca16e1a1c75bced2af09bb5ddde617e1dab9e0746bfb8afd370148d686db5
+    image: itzg/minecraft-server:2026.12.2@sha256:ca72820060715c4df280c60c6bcc67a4c1ad3d7d32b60da19066ee71f397737c
     environment:
       EULA: true
     ports:
@@ -20,4 +20,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.minecraft
   index: /
   port_map: "25565"
-  version: 2026.12.1
+  version: 2026.12.2

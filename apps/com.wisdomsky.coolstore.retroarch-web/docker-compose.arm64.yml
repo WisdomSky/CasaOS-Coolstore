@@ -1,7 +1,7 @@
 name: retroarch-web
 services:
   app:
-    image: inglebard/retroarch-web:latest@sha256:d4bd86a36edb9e20f52a16b65813f4f560c109648b6a15837ed14d48404bb149
+    image: inglebard/retroarch-web
     restart: unless-stopped
     environment:
       ROOT_WWW_PATH: /var/www/html

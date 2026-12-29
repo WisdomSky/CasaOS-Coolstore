@@ -1,7 +1,7 @@
 name: privatebin
 services:
   app:
-    image: privatebin/nginx-fpm-alpine:2.1.1@sha256:3549d6f9bf7cde8ad86e25dfdd61774ae0c2f829e8ab454d235be1c6334ee051
+    image: privatebin/nginx-fpm-alpine
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -26,4 +26,4 @@ x-casaos:
   id: com.wisdomsky.coolstore.privatebin
   index: /
   scheme: http
-  version: 2.1.1
+  version: 2.1.0
