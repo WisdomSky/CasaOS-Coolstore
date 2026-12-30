@@ -1,7 +1,7 @@
 name: magicmirror
 services:
   app:
-    image: karsten13/magicmirror:alpine-v2.38.0@sha256:cdaab2d68e5da5c3d37564957ca43c36fa6dcbccf0f00608eb6db5f46bf1a107
+    image: karsten13/magicmirror:alpine-v2.38.0@sha256:40e2cebde8b3397e7a82820b3e576828593b1c1cfafd4e20df3ab376a8869576
     restart: unless-stopped
     ports:
       - target: 8080
