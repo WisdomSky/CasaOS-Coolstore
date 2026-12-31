@@ -1,7 +1,7 @@
 name: paperless-ai
 services:
   app:
-    image: clusterzx/paperless-ai:4.13.2@sha256:5f86b8901a8be182b6d87e664cd016f488911851131b0debf3835c35c7be7773
+    image: clusterzx/paperless-ai:4.13.3@sha256:32bbcfc23457c615429bcd11865f09397a45c4251e0c6cd0c34640ee63980ee3
     restart: unless-stopped
     ports:
       - target: 3000
@@ -28,4 +28,4 @@ x-casaos:
   index: /
   port_map: "3000"
   scheme: http
-  version: 4.13.2
+  version: 4.13.3
