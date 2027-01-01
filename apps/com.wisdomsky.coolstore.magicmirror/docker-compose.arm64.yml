@@ -1,7 +1,7 @@
 name: magicmirror
 services:
   app:
-    image: karsten13/magicmirror:alpine-v2.38.0@sha256:9035a38b4480d4a7e5f359df8197d961125fb7cf7d69e6d62788c6358e5da10b
+    image: karsten13/magicmirror:alpine-v2.39.0@sha256:5b81377844e58b23fbdcbdf23aa00dcb4b5f14ca9d4cb193051fc11918b83bb9
     restart: unless-stopped
     ports:
       - target: 8080
@@ -22,4 +22,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 2.38.0
+  version: 2.39.0
