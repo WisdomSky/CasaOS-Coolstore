@@ -12,17 +12,17 @@
   "tips": {
     "before_install": "The first-run wizard asks for a TMDb API key and your media server and Seer details. Back up `/DATA/AppData/suggestarr/config_files` before updates."
   },
-  "update_at": "2027-01-01",
+  "update_at": "2027-01-02",
   "title": "SuggestArr",
   "base_url": "https://cdn.jsdelivr.net/gh/WisdomSky/CasaOS-Coolstore@gh-pages",
   "id": "com.wisdomsky.coolstore.suggestarr",
-  "version": "3.10.0",
+  "version": "3.10.1",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 53146500,
-    "arm64": 52999068
+    "amd64": 53157031,
+    "arm64": 53009546
   }
 }

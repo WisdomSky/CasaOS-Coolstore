@@ -1,7 +1,7 @@
 name: freescout
 services:
   app:
-    image: nfrastack/freescout:2.2.31@sha256:4437b6351c35de89eb834fe55bfbfdab40376778838b59f676698e072f5ea96c
+    image: nfrastack/freescout:2.2.32@sha256:8964287e6e7d420af2db08353cbabe7676bbe7775ed2323e5b8b5bfd6d0942b9
     restart: unless-stopped
     ports:
       - target: 80
@@ -54,4 +54,4 @@ x-casaos:
   index: /
   port_map: "8080"
   scheme: http
-  version: 2.2.31
+  version: 2.2.32
